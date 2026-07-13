@@ -1,0 +1,1 @@
+# It is a simple user-friendly calculator build using HTML,CSS,JavaScript
